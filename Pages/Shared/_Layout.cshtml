@@ -1,0 +1,41 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - InclusaoEventosTI</title>
+    @* <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" /> *@
+    @* <link rel="stylesheet" href="~/InclusaoEventosTI.styles.css" asp-append-version="true" /> *@
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <header class="header">
+        <h1>Evento Tech 2026</h1>
+        <nav class="nav">
+            @* login *@
+            <a href="/Login" style="background: #f1c40f; color: #000; padding: 2px 10px; border-radius: 4px; font-weight: bold;">Login</a>
+
+            <a href="#programacao">Programação</a>
+            <a href="#inscricao">Inscrição</a>
+            <a href="#participante">Área do Participante (Minha Conta)</a>
+            <a href="#certificado">Certificados</a>
+        </nav>
+    </header>
+    @* <div class="container"> *@
+        <main role="main">
+            @RenderBody()
+        </main>
+    @* </div> *@
+
+    <footer class="footer">
+        <p>&copy; 2026 - Evento Tech</p>
+    </footer>
+
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @* <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    
+*@
+    @await RenderSectionAsync("Scripts", required: false) 
+</body>
+</html>

@@ -1,0 +1,418 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|c:\\users\\andre\\desktop\\backend_c#_do_prof_eder(web.sql)\\horasqlweb\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|solutionrelative:pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|c:\\users\\andre\\desktop\\backend_c#_do_prof_eder(web.sql)\\horasqlweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|c:\\users\\andre\\desktop\\backend_c#_do_prof_eder(web.sql)\\horasqlweb\\services\\dataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|solutionrelative:services\\dataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|c:\\users\\andre\\desktop\\backend_c#_do_prof_eder(web.sql)\\horasqlweb\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|solutionrelative:pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|c:\\users\\andre\\desktop\\backend_c#_do_prof_eder(web.sql)\\horasqlweb\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|solutionrelative:pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|c:\\users\\andre\\desktop\\backend_c#_do_prof_eder(web.sql)\\horasqlweb\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|solutionrelative:models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|c:\\users\\andre\\desktop\\backend_c#_do_prof_eder(web.sql)\\horasqlweb\\models\\participante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|solutionrelative:models\\participante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|c:\\users\\andre\\desktop\\backend_c#_do_prof_eder(web.sql)\\horasqlweb\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|solutionrelative:pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|c:\\users\\andre\\desktop\\backend_c#_do_prof_eder(web.sql)\\horasqlweb\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|solutionrelative:pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|c:\\users\\andre\\desktop\\backend_c#_do_prof_eder(web.sql)\\horasqlweb\\models\\administrador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|solutionrelative:models\\administrador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|c:\\users\\andre\\desktop\\backend_c#_do_prof_eder(web.sql)\\horasqlweb\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|c:\\users\\andre\\desktop\\backend_c#_do_prof_eder(web.sql)\\horasqlweb\\models\\atividade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|solutionrelative:models\\atividade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|c:\\users\\andre\\desktop\\backend_c#_do_prof_eder(web.sql)\\horasqlweb\\models\\evento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|solutionrelative:models\\evento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|c:\\users\\andre\\desktop\\backend_c#_do_prof_eder(web.sql)\\horasqlweb\\models\\inscricao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|solutionrelative:models\\inscricao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|c:\\users\\andre\\desktop\\backend_c#_do_prof_eder(web.sql)\\horasqlweb\\horahub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|solutionrelative:horahub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|c:\\users\\andre\\desktop\\backend_c#_do_prof_eder(web.sql)\\horasqlweb\\inclusaoeventosti.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|solutionrelative:inclusaoeventosti.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|c:\\users\\andre\\desktop\\backend_c#_do_prof_eder(web.sql)\\horasqlweb\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|c:\\users\\andre\\desktop\\backend_c#_do_prof_eder(web.sql)\\horasqlweb\\tests\\gerenciadorteste.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|solutionrelative:tests\\gerenciadorteste.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|c:\\users\\andre\\desktop\\backend_c#_do_prof_eder(web.sql)\\horasqlweb\\horasqlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|solutionrelative:horasqlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|c:\\users\\andre\\desktop\\backend_c#_do_prof_eder(web.sql)\\horasqlweb\\models\\certificado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|solutionrelative:models\\certificado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|c:\\users\\andre\\desktop\\backend_c#_do_prof_eder(web.sql)\\horasqlweb\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|c:\\users\\andre\\desktop\\backend_c#_do_prof_eder(web.sql)\\horasqlweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CA56BB7F-7E72-447F-986C-CDACBD6C30BC}|InclusaoEventosTI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 50,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwBAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T22:15:04.769Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Index.cshtml",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAMwLcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T22:15:39.269Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-06T19:38:40.553Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAD4vygAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T21:12:19.466Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Pages\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Pages\\Login.cshtml.cs",
+              "RelativeToolTip": "Pages\\Login.cshtml.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAqwC8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T22:38:30.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Models\\Usuario.cs",
+              "RelativeToolTip": "Models\\Usuario.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwBAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:38:13.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DataService.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Services\\DataService.cs",
+              "RelativeDocumentMoniker": "Services\\DataService.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Services\\DataService.cs",
+              "RelativeToolTip": "Services\\DataService.cs",
+              "ViewState": "AgIAANAAAAAAAAAAAAAAwN4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T20:17:25.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Participante.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Models\\Participante.cs",
+              "RelativeDocumentMoniker": "Models\\Participante.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Models\\Participante.cs",
+              "RelativeToolTip": "Models\\Participante.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T21:28:30.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T18:10:09.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Pages\\Login.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Login.cshtml",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Pages\\Login.cshtml",
+              "RelativeToolTip": "Pages\\Login.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAwBIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T22:35:40.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Administrador.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Models\\Administrador.cs",
+              "RelativeDocumentMoniker": "Models\\Administrador.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Models\\Administrador.cs",
+              "RelativeToolTip": "Models\\Administrador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:35:54.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-05T18:12:03.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Inscricao.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Models\\Inscricao.cs",
+              "RelativeDocumentMoniker": "Models\\Inscricao.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Models\\Inscricao.cs",
+              "RelativeToolTip": "Models\\Inscricao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:38:15.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Atividade.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Models\\Atividade.cs",
+              "RelativeDocumentMoniker": "Models\\Atividade.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Models\\Atividade.cs",
+              "RelativeToolTip": "Models\\Atividade.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:38:11.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Evento.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Models\\Evento.cs",
+              "RelativeDocumentMoniker": "Models\\Evento.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Models\\Evento.cs",
+              "RelativeToolTip": "Models\\Evento.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:38:13.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HoraHub.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\HoraHub.cs",
+              "RelativeDocumentMoniker": "HoraHub.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\HoraHub.cs",
+              "RelativeToolTip": "HoraHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:38:36.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "InclusaoEventosTI.csproj",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\InclusaoEventosTI.csproj",
+              "RelativeDocumentMoniker": "InclusaoEventosTI.csproj",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\InclusaoEventosTI.csproj",
+              "RelativeToolTip": "InclusaoEventosTI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-05T20:15:59.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Certificado.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Models\\Certificado.cs",
+              "RelativeDocumentMoniker": "Models\\Certificado.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Models\\Certificado.cs",
+              "RelativeToolTip": "Models\\Certificado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:38:14.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GerenciadorTeste.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Tests\\GerenciadorTeste.cs",
+              "RelativeDocumentMoniker": "Tests\\GerenciadorTeste.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Tests\\GerenciadorTeste.cs",
+              "RelativeToolTip": "Tests\\GerenciadorTeste.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T16:27:06.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HoraSqlService.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\HoraSqlService.cs",
+              "RelativeDocumentMoniker": "HoraSqlService.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\HoraSqlService.cs",
+              "RelativeToolTip": "HoraSqlService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:38:37.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-05T18:10:51.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\Backend_C#_do_Prof_EDER(WEB.SQL)\\HoraSQLWeb\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-05T18:11:56.961Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

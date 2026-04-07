@@ -1,0 +1,210 @@
+﻿@page
+@model IndexModel
+@{
+
+	ViewData["Title"] = "Evento Tech 2026";
+
+}
+
+<main class="container">
+
+	<!-- Página Inicial -->
+	@* caso o usuario esteja logado essa parte não aparece *@
+	@if (string.IsNullOrEmpty(Model.NomeLogado))
+	{
+
+		<section class="hero">
+			<h2>Conhecimento que transforma</h2>
+			<p>Um evento online sobre tecnologia, inovação e desenvolvimento.</p>
+			<a href="#inscricao" style="text-decoration: none;">
+				<button style="cursor: pointer;">Inscreva-se agora</button>
+			</a>
+		</section>
+	}
+
+	<!-- Programação -->
+	<section id="programacao">
+		@* aparecer o nome da pessoa logada *@
+		@if (!string.IsNullOrEmpty(Model.NomeLogado))
+		{
+			<h3 style="color: #0a3d62; margin-bottom: 10px;">Olá, @Model.NomeLogado! </h3>
+		}
+
+		@if (Model.UsuarioTipo == "Admin")
+		{
+			<div style="background-color: #2c3e50; color: white; padding: 20px; border-radius: 8px; margin-bottom: 30px;">
+				<h3>Painel de Administração</h3>
+				<p>Você está logado como Administrador. O que deseja fazer?</p>
+				<div style="display: flex; gap: 10px; margin-top: 10px;">
+					<button style="background: #27ae60; cursor: pointer;" onclick="adminAcao('Cadastrar Nova Atividade')">Cadastrar Nova Atividade</button>
+					<button style="background: #e67e22; cursor: pointer;" onclick="adminAcao('Criar Novo Usuário')">Criar Novo Usuário</button>
+					<button style="background: #2980b9; cursor: pointer;" onclick="adminAcao('Listar Participantes')">Listar Participantes</button>
+				</div>
+			</div>
+		}
+
+		<h2>Programação do Evento</h2>
+		<div class="cards">
+			@if (Model.ListaAtividades != null)
+			{
+				@foreach (var atividade in Model.ListaAtividades)
+				{
+					@* <div class="card" style="border-left: 5px solid #0a3d62; cursor: pointer;" onclick="assistirTransmissao('@atividade.Titulo')"> *@
+					@* caso o usuario não esteja logado ele não vai poder entrar  *@
+					<div class="card" style="border-left: 5px solid #0a3d62; cursor: pointer;"
+						 onclick="@(!string.IsNullOrEmpty(Model.NomeLogado) ?$"assistirTransmissao('{atividade.Titulo}')"
+										 	 : "alert('Acesso negado! Você precisa estar logado para assistir às transmissões.')")">
+				<h3>@atividade.Titulo</h3>
+				<p><strong>Horário:</strong> @atividade.Horario</p>
+				<p><em>@atividade.Descricao</em></p>
+				<p style="font-size: 0.85rem; color: #555;">Vagas: @atividade.VagasTotais</p>
+
+				@if (!string.IsNullOrEmpty(atividade.LinkVideoLibras))
+						{
+							<div style="margin-top: 10px;">
+								<span style="font-size: 0.75rem; background: #2ecc71; color: white; padding: 4px 8px; border-radius: 4px; font-weight: bold;">
+									ACESSÍVEL EM LIBRAS
+								</span>
+							</div>
+						}
+						else
+						{
+							<div style="margin-top: 10px;">
+								<span style="font-size: 0.75rem; background: #95a5a6; color: white; padding: 4px 8px; border-radius: 4px;">
+									Apenas Áudio/Texto
+								</span>
+							</div>
+						}
+					</div>
+				}
+			}
+		</div>
+	</section>
+
+	<!-- Inscrição -->
+	@* caso o usuario esteja logado essa parte não aparece *@
+	@if (string.IsNullOrEmpty(Model.NomeLogado))
+	{
+		<section id="inscricao">
+			<h2>Inscrição</h2>
+
+			@if (TempData["Mensagem"] != null)
+			{
+				<div style="background-color: #d4edda; color: #155724; padding: 10px; margin-bottom: 15px; border-radius: 5px;">
+					@TempData["Mensagem"]
+				</div>
+			}
+
+			@if (TempData["ErroCadastro"] != null)
+			{
+				<div style="background-color: #f8d7da; color: #721c24; padding: 10px; margin-bottom: 15px; border-radius: 5px; border: 1px solid #f5c6cb;">
+					@TempData["ErroCadastro"]
+				</div>
+			}
+
+			<form class="form" method="post">
+				<label>
+					Nome
+					<input type="text" name="NomeParticipante" required>
+				</label>
+
+				<label>
+					E-mail
+					<input type="email" name="EmailParticipante" required>
+				</label>
+
+				<label>
+					CPF
+					<input type="text" name="CPF" placeholder="000.000.000-00" required>
+				</label>
+
+				<label>
+					Crie uma Senha
+					<input type="password" name="SenhaParticipante" required>
+				</label>
+
+				<label>
+					Instituição
+					<select name="Instituicao" required style="padding: .6rem; width: 100%;">
+						<option value="">Selecione...</option>
+						<option value="UNIP">UNIP</option>
+						<option value="FIEB">FIEB</option>
+						<option value="USP">USP</option>
+					</select>
+				</label>
+
+				<label style="display: flex; align-items: center; gap: 10px; cursor: pointer; margin-top: 10px;">
+					<input type="checkbox" name="RequerLibras" value="true" style="width: 20px; height: 20px;">
+					Necessito de intérprete de Libras (Acessibilidade)
+				</label>
+
+				<button type="submit" style="margin-top: 15px;">Confirmar Inscrição</button>
+			</form>
+		</section>
+	}
+
+	@* caso não esteja logado o usuário não irá ver isso, ele precisa logar primeir *@
+	@* caso admin, mesma coisa *@
+	@if (Model.UsuarioTipo != "Admin")
+	{
+		@if (!string.IsNullOrEmpty(Model.NomeLogado))
+		{
+			<!-- Área do Participante/Minha Conta -->
+			<section id="participante" style="background-color: #f9f9f9; padding: 20px; border-radius: 8px; border: 1px dashed #ccc;">
+				<h2>Minha Conta</h2>
+				<div style="display: grid; gap: 10px; margin-top: 15px;">
+					<p><strong>Nome:</strong> @Model.NomeLogado</p>
+					<p><strong>E-mail:</strong> @Model.EmailLogado</p>
+					<p><strong>CPF:</strong> @Model.CpfLogado</p>
+				</div>
+			</section>
+
+			<!-- Certificados -->
+			<section id="certificado" style="background-color: #f9f9f9; padding: 20px; border-radius: 8px; border: 1px dashed #ccc; margin-top: 20px;">
+				<h2>Certificados</h2>
+				<p>Consulte ou emita seu certificado após a participação.</p>
+
+				<div style="display: flex; gap: 10px; margin-top: 10px;">
+					<input type="text" id="cpfCertificado" placeholder="Digite seu CPF para validar" style="padding: 8px; flex: 1;">
+					<button type="button" onclick="gerarCertificado('@Model.CpfLogado', '@Model.NomeLogado')">Consultar</button>
+				</div>
+			</section>
+		}
+	}
+
+	@section Scripts {
+		<script>
+			function assistirTransmissao(titulo) {
+				window.alert("Redirecionando para a transmissão ao vivo da atividade: " + titulo + ".\n\n(Ação simulada para fins de demonstração do PIM)");
+			}
+
+			function adminAcao(nomeAcao) {
+				window.alert("Você clicou em: " + nomeAcao + ".\n\n" +							 
+							 "Objetivo: Esta ação abriria um formulário dedicado para " + nomeAcao.toLowerCase() + " no banco de dados JSON.");
+			}
+
+			function gerarCertificado(cpfReal, nomeUsuario) {
+				var cpfDigitado = document.getElementById('cpfCertificado').value;
+
+				if (cpfDigitado === "") {
+					window.alert("Por favor, digite seu CPF.");
+					return;
+				}
+
+				// validação o CPF digitado deve ser o do logado
+				if (cpfDigitado === cpfReal) {
+					// mensagem do certificado disponível, (para demonstração)
+					// código de autenticação para cada consulta
+					window.alert("CERTIFICADO DISPONÍVEL!\n\n" +
+								 "Certificamos que " + nomeUsuario + " participou do Evento Tech 2026.\n" +
+								 "Carga horária: 10 horas.\n" +
+								 "Código de Autenticação: PIM-" + Math.floor(Math.random() * 1000000));
+				}
+				else {
+					window.alert("CPF não confere com o usuário logado ou participação não encontrada.");
+				}
+			}
+		</script>
+	}
+</main>
+

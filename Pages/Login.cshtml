@@ -1,0 +1,31 @@
+﻿@page
+@model InclusaoEventosTI.Pages.LoginModel
+@{
+    ViewData["Title"] = "Acesso ao Sistema";
+}
+
+<main class="container" style="max-width: 400px; margin-top: 50px;">
+    
+
+    @if (TempData["Erro"] != null)
+    {
+        <div style="background-color: #f8d7da; color: #721c24; padding: 10px; border-radius: 5px; margin-bottom: 15px;">
+            @TempData["Erro"]
+        </div>
+    
+    }
+
+
+    <form method="post" class="form" style="">
+        <h2>Login</h2>
+        <label>
+            CPF
+            <input type="text" name="CpfLogin" placeholder="000.000.000-00" required>
+        </label>
+        <label>
+            Senha
+            <input type="password" name="SenhaLogin" required>
+        </label>
+        <button type="submit">Entrar</button>
+    </form>
+</main>

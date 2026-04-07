@@ -1,0 +1,202 @@
+{
+  "Eventos": [
+    {
+      "Id": 1,
+      "Titulo": "Evento Tech 2026",
+      "DataInicio": "2026-04-06T22:08:26.0059516-03:00",
+      "Atividades": [
+        {
+          "Id": 1,
+          "Titulo": "HTML e CSS Modernos",
+          "Descricao": "Fundamentos da web.",
+          "Horario": "09:00 - 11:00",
+          "VagasTotais": 50,
+          "LinkVideoLibras": "link"
+        },
+        {
+          "Id": 2,
+          "Titulo": "JavaScript Avan\u00E7ado",
+          "Descricao": "L\u00F3gica e fun\u00E7\u00F5es.",
+          "Horario": "11:30 - 13:00",
+          "VagasTotais": 40,
+          "LinkVideoLibras": "link"
+        },
+        {
+          "Id": 3,
+          "Titulo": "Acessibilidade Web",
+          "Descricao": "Inclus\u00E3o com Libras.",
+          "Horario": "14:00 - 16:00",
+          "VagasTotais": 100,
+          "LinkVideoLibras": "link"
+        },
+        {
+          "Id": 4,
+          "Titulo": "Web Responsiva",
+          "Descricao": "Layouts para mobile.",
+          "Horario": "16:30 - 18:00",
+          "VagasTotais": 30,
+          "LinkVideoLibras": null
+        }
+      ]
+    },
+    {
+      "Id": 1,
+      "Titulo": "Semana de Tecnologia 2026",
+      "DataInicio": "2026-04-06T22:08:42.3816927-03:00",
+      "Atividades": [
+        {
+          "Id": 101,
+          "Titulo": "Desenvolvimento C# para Todos",
+          "Descricao": null,
+          "Horario": null,
+          "VagasTotais": 2,
+          "LinkVideoLibras": "http://video.libras/aula1"
+        }
+      ]
+    },
+    {
+      "Id": 1,
+      "Titulo": "Semana de Tecnologia 2026",
+      "DataInicio": "2026-04-06T22:08:45.3426145-03:00",
+      "Atividades": [
+        {
+          "Id": 101,
+          "Titulo": "Desenvolvimento C# para Todos",
+          "Descricao": null,
+          "Horario": null,
+          "VagasTotais": 2,
+          "LinkVideoLibras": "http://video.libras/aula1"
+        }
+      ]
+    },
+    {
+      "Id": 1,
+      "Titulo": "Semana de Tecnologia 2026",
+      "DataInicio": "2026-04-06T22:09:04.8865571-03:00",
+      "Atividades": [
+        {
+          "Id": 101,
+          "Titulo": "Desenvolvimento C# para Todos",
+          "Descricao": null,
+          "Horario": null,
+          "VagasTotais": 2,
+          "LinkVideoLibras": "http://video.libras/aula1"
+        }
+      ]
+    },
+    {
+      "Id": 1,
+      "Titulo": "Semana de Tecnologia 2026",
+      "DataInicio": "2026-04-06T22:09:07.8426818-03:00",
+      "Atividades": [
+        {
+          "Id": 101,
+          "Titulo": "Desenvolvimento C# para Todos",
+          "Descricao": null,
+          "Horario": null,
+          "VagasTotais": 2,
+          "LinkVideoLibras": "http://video.libras/aula1"
+        }
+      ]
+    }
+  ],
+  "Participantes": [
+    {
+      "RequerInterpreteLibras": true,
+      "Instituicao": "UNIP",
+      "Id": 1,
+      "Nome": "Participante Teste",
+      "Email": "participa@gmail.com",
+      "CPF": "123.456.789-00",
+      "Senha": null
+    },
+    {
+      "RequerInterpreteLibras": true,
+      "Instituicao": "UNIP",
+      "Id": 1,
+      "Nome": "Participante Teste",
+      "Email": "participa@gmail.com",
+      "CPF": "123.456.789-00",
+      "Senha": null
+    },
+    {
+      "RequerInterpreteLibras": true,
+      "Instituicao": "UNIP",
+      "Id": 1,
+      "Nome": "Participante Teste",
+      "Email": "participa@gmail.com",
+      "CPF": "123.456.789-00",
+      "Senha": null
+    },
+    {
+      "RequerInterpreteLibras": true,
+      "Instituicao": "UNIP",
+      "Id": 1,
+      "Nome": "Participante Teste",
+      "Email": "participa@gmail.com",
+      "CPF": "123.456.789-00",
+      "Senha": null
+    },
+    {
+      "RequerInterpreteLibras": true,
+      "Instituicao": "UNIP",
+      "Id": 1,
+      "Nome": "Participante Teste",
+      "Email": "participa@gmail.com",
+      "CPF": "123.456.789-00",
+      "Senha": null
+    },
+    {
+      "RequerInterpreteLibras": true,
+      "Instituicao": "UNIP",
+      "Id": 1,
+      "Nome": "Participante Teste",
+      "Email": "participa@gmail.com",
+      "CPF": "123.456.789-00",
+      "Senha": null
+    },
+    {
+      "RequerInterpreteLibras": true,
+      "Instituicao": "UNIP",
+      "Id": 7,
+      "Nome": "Andreu",
+      "Email": "csilvaandrey2006@gmail.com",
+      "CPF": "559.826.738-11",
+      "Senha": "123"
+    }
+  ],
+  "Inscricoes": [
+    {
+      "Id": 1,
+      "ParticipanteId": 1,
+      "AtividadeId": 101,
+      "DataInscricao": "2026-04-06T22:08:19.6725795-03:00",
+      "PresencaConfirmada": true
+    },
+    {
+      "Id": 2,
+      "ParticipanteId": 1,
+      "AtividadeId": 101,
+      "DataInscricao": "2026-04-06T22:08:22.9318637-03:00",
+      "PresencaConfirmada": false
+    }
+  ],
+  "Administradores": [
+    {
+      "NivelAcesso": "Master",
+      "Id": 1,
+      "Nome": "Admin Andrey",
+      "Email": "admin@ti.com",
+      "CPF": "123",
+      "Senha": "123"
+    }
+  ],
+  "Certificados": [
+    {
+      "Id": 1,
+      "InscricaoId": 1,
+      "DataEmissao": "2026-04-06T22:08:20.0006993-03:00",
+      "CodigoAutenticacao": "3730E5EC"
+    }
+  ]
+}

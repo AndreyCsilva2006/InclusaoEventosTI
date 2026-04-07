@@ -1,0 +1,104 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header e navegação */
+.header {
+    background: #0a3d62;
+    color: #fff;
+    padding: 1rem;
+}
+
+    .header h1 {
+        margin-bottom: .5rem;
+    }
+
+.nav {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+    .nav a {
+        color: #fff;
+        text-decoration: none;
+    }
+
+/* Container principal com Grid */
+.container {
+    display: grid;
+    gap: 2rem;
+    padding: 2rem;
+    min-height: 80vh
+}
+
+/* Hero */
+.hero {
+    background: #f1f1f1;
+    padding: 2rem;
+    text-align: center;
+}
+
+    .hero button {
+        margin-top: 1rem;
+        padding: .8rem 1.2rem;
+    }
+
+/* Programação */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+}
+
+.card {
+    background: #e3e3e3;
+    padding: 1rem;
+    border-radius: 6px;
+}
+
+/* Formulário */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 400px;
+}
+
+input, button {
+    padding: .6rem;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    background: #0a3d62;
+    color: #fff;
+    padding: 1rem;
+}
+
+/* Media Query */
+@media (max-width: 768px) {
+    .nav {
+        flex-direction: column;
+    }
+
+    .container {
+        padding: 1rem;
+    }
+}
+
+main {
+    flex: 1;
+}
